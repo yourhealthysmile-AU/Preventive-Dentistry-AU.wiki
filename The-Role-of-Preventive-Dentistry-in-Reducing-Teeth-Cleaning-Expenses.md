@@ -34,7 +34,7 @@ Preventive dentistry encourages good oral hygiene practices, reducing the likeli
 Preventive treatments such as dental sealants and fluoride applications are generally affordable and can prevent more expensive procedures in the future.
 
 ## Tips for Effective Preventive Dentistry
-To maximize the benefits of preventive dentistry and minimize teeth cleaning expenses, consider the following tips:
+To maximise the benefits of preventive dentistry and minimise teeth cleaning expenses, consider the following tips:
 
 1. Regular Dental Check-ups: Don't skip your biannual dental appointments. They are the cornerstone of preventive care.
 
